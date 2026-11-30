@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1046-last-stone-weight](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/1046-last-stone-weight) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/1357-apply-discount-every-n-orders) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -105,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/1357-apply-discount-every-n-orders) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -240,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/1357-apply-discount-every-n-orders) |
 ## Binary Search Tree
 |  |
 | ------- |
