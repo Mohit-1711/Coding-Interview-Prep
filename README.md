@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0143-reorder-list](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/0143-reorder-list) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Recursion
 |  |
 | ------- |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2409-count-days-spent-together](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/2409-count-days-spent-together) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/3884-first-matching-character-from-both-ends) |
 ## Backtracking
@@ -357,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Graph Coloring
 |  |
 | ------- |
