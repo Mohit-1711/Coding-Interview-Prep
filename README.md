@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/1357-apply-discount-every-n-orders) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2256-minimum-average-difference](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/2256-minimum-average-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -315,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2256-minimum-average-difference](https://github.com/Mohit-1711/Coding-Interview-Prep/tree/master/2256-minimum-average-difference) |
 ## Tournament Sort
 |  |
 | ------- |
